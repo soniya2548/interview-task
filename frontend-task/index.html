@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Campaign Dashboard</title>
+
+        <link rel="stylesheet" href="./assets/css/style.css" />
+        <link rel="stylesheet" href="./assets/css/responsive.css" />
+        <link rel="stylesheet" href="./assets/js/script.js" />
+    </head>
+
+    <body>
+
+        <div class="layout">
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <div class="sidebar__top">
+                    <div class="logo-section">
+                        <h2 class="logo">
+                            <img src="./assets/img/logo-icon.png"
+                                class="logo-icon"
+                                alt="logo">
+                            Frontend Task
+                        </h2>
+                        <img src="./assets/img/panel-right-close.png"
+                            class
+                            alt="lopanel-right-closego">
+                    </div>
+                    <button class="menu active">
+                        <img src="./assets/img/marketing.png" alt="marketing">
+                        Campaign
+                    </button>
+                </div>
+
+                <div class="sidebar__bottom">
+                    <div class="profile">
+
+                        <div class="profile__info">
+                            <img src="https://i.pravatar.cc/40" />
+                            <div class="user-name">
+                                <p class="name">John Doe</p>
+                                <span class="role">Admin</span>
+                            </div>
+                        </div>
+                        <div class="user-email">
+                            <h4>Email</h4>
+                            <p class="email">johndoe@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="theme-toggle">
+                        <button>☀ Light</button>
+                        <button>🌙 Dark</button>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main -->
+            <div class="main">
+
+                <!-- Header -->
+                <header class="header">
+                    <div class="header__left">
+                        <h3>Campaign</h3>
+                    </div>
+
+                    <div class="header__right">
+                        <img src="https://i.pravatar.cc/40" />
+                    </div>
+                </header>
+
+                <!-- Page Content -->
+                <main class="content">
+
+                    <!-- Top Filters -->
+                    <div class="content__top">
+
+                        <select class="dropdown">
+                            <option>All</option>
+                            <option>Active</option>
+                            <option>Paused</option>
+                        </select>
+
+                        <div class="search-box">
+                            <input type="text" placeholder="Search..." />
+                            <span class="search-icon">🔍</span>
+                        </div>
+
+                    </div>
+
+                    <!-- Empty State -->
+                    <div class="empty">
+
+                        <img
+                            src="https://cdn-icons-png.flaticon.com/512/7486/7486743.png" />
+
+                        <h3>No Campaign Found</h3>
+
+                        <button class="btn-primary">New Campaign</button>
+
+                    </div>
+
+                </main>
+
+            </div>
+
+        </div>
+
+        <!-- Modal -->
+        <div class="modal" id="modal">
+            <div class="modal-overlay"></div>
+
+            <div class="modal-box">
+
+                <!-- Header -->
+                <div class="modal-header">
+                    <div>
+                        <h2>Select Workflow Mode</h2>
+                        <p>Choose how you want your campaign to behave</p>
+                    </div>
+                    <span class="close-btn" id="closeModal">✕</span>
+                </div>
+
+                <!-- Body -->
+                <div class="modal-body">
+
+                    <!-- Card 1 -->
+                    <label class="workflow-card active">
+                        <input type="radio" name="workflow" checked />
+
+                        <div class="card-content">
+                            <div class="left">
+                                <h3>
+                                    Advanced Workflow
+                                    <span class="tag">Recommended</span>
+                                </h3>
+                                <p>Best for high-volume outreach</p>
+
+                                <ul>
+                                    <li>Conditional logic</li>
+                                    <li>Multiple paths</li>
+                                    <li>More control</li>
+                                </ul>
+                            </div>
+
+                            <img
+                                src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" />
+                        </div>
+                    </label>
+
+                    <!-- Card 2 -->
+                    <label class="workflow-card">
+                        <input type="radio" name="workflow" />
+
+                        <div class="card-content">
+                            <div class="left">
+                                <h3>Standard Workflow</h3>
+                                <p>Best for beginners</p>
+
+                                <ul>
+                                    <li>Linear steps</li>
+                                    <li>No conditions</li>
+                                    <li>Easy Setup</li>
+                                </ul>
+                            </div>
+
+                            <img
+                                src="https://cdn-icons-png.flaticon.com/512/1828/1828817.png" />
+                        </div>
+                    </label>
+
+                </div>
+
+                <!-- Footer -->
+                <div class="modal-footer">
+                    <button class="btn-secondary"
+                        id="closeModal2">Close</button>
+                    <button class="btn-primary1">Next</button>
+                </div>
+
+            </div>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</html>

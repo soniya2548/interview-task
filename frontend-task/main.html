@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Frontend Task</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/responsive.css" />
+
+</head>
+
+<body>
+
+    <div class="app">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class>
+                <div class="logo"> <img src="./assets/img/logo-icon.png" class="logo-icon" alt="logo">Frontend Task
+                </div>
+
+                <nav>
+                    <button class="menu active"><img src="./assets/img/marketing.png" alt="marketing">
+                        Campaign</button>
+                </nav>
+            </div>
+            <div>
+                <div class="profile-card" style="background-color: #F4F5F8;">
+                    <div class="profile-info">
+                        <img src="./assets/img/Active.png" />
+                        <div>
+                            <p style="font-family: 14px; color: #1F1E23;">John
+                                Doe</p>
+                            <span style="font-size: 12px; color: #727273;">Admin</span>
+                        </div>
+                    </div>
+                    <h4 style="color: #727273; font-size: 12px; margin-top: 5px; font-weight: 400;">Email</h4>
+                    <p class="email" style="color: #44424D; font-size: 14px;">johndoe@gmail.com</p>
+                </div>
+                <div class="theme-toggle">
+                    <button class="theme-btn active" data-theme="light">
+                        <img src="./assets/img/sun-03.png" /> Light
+                    </button>
+
+                    <button class="theme-btn" data-theme="dark">
+                        <img src="./assets/img/moon-02.png" /> Dark
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main -->
+        <main class="main">
+
+            <!-- Header -->
+            <header class="header">
+                <div class="breadcrumb"><img src="./assets/img/home.png" style="width: 18px;" alt="home"> <img
+                        src="./assets/img/arrow-icon.png" style="width: 6px; height: 11px;" alt="home">
+                    <span>Campaign</span>
+                </div>
+
+                <div class="profile">
+                    <div style="text-align: end;">
+                        <p>John Doe</p>
+                        <span>Admin</span>
+                    </div>
+                    <img src="./assets/img/Active.png" />
+                </div>
+            </header>
+            <div style="background-color: #FFFFFF;padding: 20px; border-radius: 5px; margin-top: 20px;">
+                <!-- Filters -->
+                <div class="filters">
+                    <select class="dropdown">
+                        <option>All</option>
+                        <option>Active</option>
+                    </select>
+
+                    <div class="search-box">
+                        <span class="search-icon"><img src="./assets/img/search-01.png" alt></span>
+                        <input type="text" placeholder="Search..." />
+                    </div>
+                </div>
+
+                <!-- Empty State -->
+                <div class="empty">
+                    <img src="./assets/img/OBJECT.png" />
+                    <button class="btn-primary" id="openModal">New
+                        Campaign</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <!-- Modal -->
+    <div class="modal" id="modal">
+        <div class="modal-overlay"></div>
+
+        <div class="modal-box">
+
+            <!-- Header -->
+            <div class="modal-header">
+                <div>
+                    <h2>Select Workflow Mode</h2>
+                    <p>Choose how you want your campaign to behave</p>
+                </div>
+                <button class="close-modal" id="closeModal"><img src="./assets/img/cancel-circle.png" alt></button>
+            </div>
+
+            <!-- Body -->
+            <div class="modal-body">
+
+                <!-- Card 1 -->
+                <label class="workflow-card active">
+
+                    <div class="card-content">
+                        <input type="radio" name="workflow" checked />
+
+                        <!-- LEFT SIDE (radio + text) -->
+                        <div class="card-left">
+                            <div class="text">
+                                <h3>
+                                    Advanced Workflow
+                                    <span class="tag">Recommended</span>
+                                </h3>
+                                <p>Best for high-volume outreach</p>
+
+                                <ul>
+                                    <li>Conditional logic</li>
+                                    <li>Multiple paths</li>
+                                    <li>More control</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- RIGHT IMAGE -->
+                    <div class="card-image">
+                        <img src="./assets/img/Frame 11.png" />
+                    </div>
+                </label>
+
+                <!-- Card 2 -->
+                <label class="workflow-card">
+
+                    <div class="card-content">
+                        <input type="radio" name="workflow" />
+
+                        <!-- LEFT SIDE -->
+                        <div class="card-left">
+                            <div class="text">
+                                <h3>Standard Workflow</h3>
+                                <p>Best for beginners</p>
+
+                                <ul>
+                                    <li>Linear steps</li>
+                                    <li>No conditions</li>
+                                    <li>Easy Setup</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="card-image">
+                        <!-- RIGHT IMAGE -->
+                        <img src="./assets/img/Frame 12.png" />
+                    </div>
+
+                </label>
+
+            </div>
+
+            <!-- Footer -->
+            <div class="modal-footer">
+                <button class="btn-secondary" id="closeModal2">Close</button>
+                <button class="btn-primary1" id="nextBtn">Next</button>
+            </div>
+
+        </div>
+    </div>
+    <script src="./assets/js/script.js" defer></script>
+
+    <script>
+        document.getElementById("openModal").onclick = function () {
+            document.getElementById("modal").classList.add("show");
+        };
+    </script>
+    <script>
+        document.getElementById("openModal").onclick = function () {
+            document.getElementById("modal").classList.add("show");
+        };
+
+        document.getElementById("nextBtn").onclick = function () {
+            window.location.href = "advance-comp.html"; // next page
+        };
+    </script>    
+
+</body>
+
+</html>

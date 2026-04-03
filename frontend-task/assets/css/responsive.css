@@ -1,0 +1,59 @@
+@media (max-width: 768px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .sidebar__top {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+
+  .sidebar__bottom {
+    display: none;
+  }
+
+  .header {
+    padding: 10px;
+  }
+
+  .content {
+    padding: 10px;
+  }
+  .content__top {
+    flex-direction: column;
+    gap: 10px;
+    align-items: stretch;
+  }
+
+  .search-box input {
+    width: 100%;
+  }
+
+  .empty {
+    height: 50vh;
+  }
+}
+
+/* main css */
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+  .cards {
+    flex-direction: column;
+  }
+}
